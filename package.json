@@ -44,7 +44,7 @@
   "homepage": "https://github.com/Xiphe/yaml-doc-query#readme",
   "devDependencies": {
     "@types/jest": "28.1.8",
-    "esbuild": "0.15.5",
+    "esbuild": "0.25.0",
     "jest": "28.1.3",
     "markdown-to-test": "0.3.0",
     "prettier": "2.7.1",
